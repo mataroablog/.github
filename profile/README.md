@@ -4,7 +4,7 @@
 
 Mataroa is:
 
-* [open source](https://github.com/mataroa-blog/mataroa)
+* [open source](https://github.com/mataroablog/mataroa)
 * [privacy-conscious](https://mataroa.blog/modus/operandi/)
 * [data-interoperability-conscious](https://mataroa.blog/export/)
 
